@@ -1,1 +1,2 @@
-Idea 1: We can create Point of Sales system.It is something like a store people uses for billing and inventory purpose.
+ 
+MyInventoryService: This the inventory management application which will take care of the inventory present in the ware house.
